@@ -4,85 +4,125 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hariharan K | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+    <a href="#home" class="logo">Hariharan<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<header>
-  <a href="#home" class="logo">Hariharan<span>.</span></a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <main>
+    <section id="home" class="hero">
+      <div class="intro">
+        <h1>Hariharan K</h1>
+        <h2>Data Analyst</h2>
+        <p>I turn raw data into clear insights using SQL, Python, Excel, Tableau and Power BI.</p>
+        <a href="#projects" class="btn">View my work</a>
+        <a href="mailto:harikannan2955@gmail.com" class="btn light">Hire me</a>
+      </div>
+      <img src="photo.jpg" alt="Hariharan K" class="photo">
+    </section>
 
-<section id="home" class="hero">
-  <div class="intro">
-    <h1>Hariharan K</h1>
-    <h2>Data Analyst</h2>
-    <p>I turn raw data into clear insights using SQL, Python, Excel, Tableau and Power BI.</p>
-    <a href="#projects" class="btn">View my work</a>
-    <a href="mailto:harikannan295@gmail.com" class="btn light">Hire me</a>
-  </div>
-  <img src="photo.jpg" alt="Hariharan K" class="photo">
-</section>
+    <section class="stats" aria-label="Project highlights">
+      <div><b>12,000</b> shipments analysed</div>
+      <div><b>6</b> Tableau story pages</div>
+      <div><b>7</b> SQL analysis modules</div>
+    </section>
 
-<div class="stats">
-  <div><b>12,000</b>shipments analysed</div>
-  <div><b>6</b>Tableau story pages</div>
-  <div><b>7</b>SQL analysis modules</div>
-</div>
+    <section id="about">
+      <h2>About me</h2>
+      <p class="narrow">
+        I am an Electronics and Communication Engineering graduate with Data Analytics training.
+        I have built practical projects with SQL, Excel, Python, Tableau and Power BI, and I am
+        looking to start my career as a Data Analyst.
+      </p>
+    </section>
 
-<section id="about">
-  <h2>About me</h2>
-  <p class="narrow">I am an Electronics and Communication Engineering graduate with Data Analytics training. I have built practical projects with SQL, Excel, Python, Tableau and Power BI, and I am looking to start my career as a Data Analyst.</p>
-</section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Databases</h3>
+          <p>SQL, MySQL, PostgreSQL, DBeaver</p>
+        </div>
+        <div class="card">
+          <h3>Analysis</h3>
+          <p>Python, Pandas, Excel, data cleaning, EDA</p>
+        </div>
+        <div class="card">
+          <h3>Visualization</h3>
+          <p>Tableau, Power BI, dashboards</p>
+        </div>
+      </div>
+    </section>
 
-<section id="skills">
-  <h2>Skills</h2>
-  <div class="grid">
-    <div class="card"><h3>Databases</h3><p>SQL, MySQL, PostgreSQL, DBeaver</p></div>
-    <div class="card"><h3>Analysis</h3><p>Python, Pandas, Excel, data cleaning, EDA</p></div>
-    <div class="card"><h3>Visualization</h3><p>Tableau, Power BI, dashboards</p></div>
-  </div>
-</section>
+    <section id="projects">
+      <h2>Featured projects</h2>
+      <div class="grid">
+        <article class="card">
+          <img
+            src="projects/swiftship-preview.png"
+            alt="SwiftShip executive overview dashboard"
+            class="shot"
+          >
+          <h3>SwiftShip Logistics Analytics</h3>
+          <p>Analysed delivery performance, couriers, costs and customer feedback across 12,000 shipments.</p>
+          <p><strong>Key finding:</strong> 50.90% of valid delivery records were late.</p>
+          <p class="tools">Python · Pandas · MySQL · Excel · Tableau</p>
+          <a href="projects/swiftship-story.pdf" target="_blank" rel="noopener noreferrer" class="btn">
+            View story (PDF)
+          </a>
+          <a href="https://github.com/harikannan2955/Project-Overall-Files"
+             target="_blank" rel="noopener noreferrer" class="btn">
+            View on GitHub
+          </a>
+        </article>
 
-<section id="projects">
-  <h2>Featured projects</h2>
-  <div class="grid">
-    <article class="card">
-      <img src="projects/swiftship-preview.png" alt="SwiftShip executive overview dashboard" class="shot">
-      <h3>SwiftShip Logistics Analytics</h3>
-      <p>Analysed delivery performance, couriers, costs and customer feedback across 12,000 shipments.</p>
-      <p><strong>Key finding:</strong> 50.90% of valid delivery records were late.</p>
-      <p class="tools">Python · Pandas · MySQL · Excel · Tableau</p>
-      <a href="projects/swiftship-story.pdf" target="_blank" class="btn">View story (PDF)</a>
-      <a href="https://github.com/harikannan2955/Project-Overall-Files" target="_blank" rel="noopener" class="btn">View on GitHub</a>
-    </article>
+        <article class="card">
+          <img
+            src="projects/sales-dashboard.png"
+            alt="Sales and product analytics dashboard"
+            class="shot"
+          >
+          <h3>Sales &amp; Product Analytics</h3>
+          <p>Analysed revenue, orders, customers, products, returns and regions.</p>
+          <p><strong>Highlight:</strong> ₹17,625.11M revenue and ₹5,652.88M profit across 600K orders.</p>
+          <p class="tools">SQL · PostgreSQL · DBeaver · Power BI</p>
+          <a href="projects/sales-dashboard.png" target="_blank" rel="noopener noreferrer" class="btn">
+            View dashboard
+          </a>
+          <a href="https://github.com/harikannan2955/Data-Analytics_Real_world_Project--Sales-ProductAnalytics-"
+             target="_blank" rel="noopener noreferrer" class="btn">
+            View on GitHub
+          </a>
+        </article>
+      </div>
+    </section>
 
-    <article class="card">
-      <img src="projects/sales-dashboard.png" alt="Sales and product analytics dashboard" class="shot">
-      <h3>Sales &amp; Product Analytics</h3>
-      <p>Analysed revenue, orders, customers, products, returns and regions.</p>
-      <p><strong>Highlight:</strong> ₹17,625.11M revenue and ₹5,652.88M profit across 600K orders.</p>
-      <p class="tools">SQL · PostgreSQL · DBeaver · Power BI</p>
-      <a href="projects/sales-dashboard.png" target="_blank" class="btn">View dashboard</a>
-      <a href="https://github.com/harikannan2955/Data-Analytics_Real_world_Project--Sales-ProductAnalytics-" target="_blank" rel="noopener" class="btn">View on GitHub</a>
-    </article>
-  </div>
-</section>
+    <section id="contact">
+      <h2>Let’s work together</h2>
+      <p>I am open to Data Analyst opportunities.</p>
+      <a href="mailto:harikannan2955@gmail.com" class="btn">Email me</a>
+      <a href="https://www.linkedin.com/in/hariharan-k-81b530304/"
+         target="_blank" rel="noopener noreferrer" class="btn">
+        LinkedIn
+      </a>
+      <a href="https://github.com/harikannan2955"
+         target="_blank" rel="noopener noreferrer" class="btn">
+        GitHub
+      </a>
+    </section>
+  </main>
 
-<section id="contact">
-  <h2>Let's work together</h2>
-  <p>I am open to Data Analyst opportunities.</p>
-  <a href="mailto:harikannan2955@gmail.com" class="btn">Email me</a>
-  <a href="https://www.linkedin.com/in/hariharan-k-81b530304/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
-  <a href="https://github.com/harikannan2955" target="_blank" rel="noopener" class="btn">GitHub</a>
-</section>
-
-<footer>© 2026 Hariharan K</footer>
+  <footer>© 2026 Hariharan K</footer>
 </body>
 </html>
